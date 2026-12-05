@@ -1,5 +1,7 @@
 # CleanFrame
 
+**Based on [CleanFrame](https://github.com/nthnclrk/CleanFrame).** This is Mark’s Frame sideload fork (`maaaaarkf/CleanFrame`) for Developer Mode install on a Samsung The Frame — not upstream, and not a PR against Nathan’s project.
+
 A quieter home screen for Samsung The Frame. Your apps, a photograph and the time, with an interface made for the TV remote.
 
 ![CleanFrame browser preview using the bundled Manrope font](docs/images/cleanframe-dock.jpg)
@@ -15,8 +17,9 @@ I highly recommend forking it and building on top of it, ideally with a coding a
 You need Node.js 22.13+ (22 LTS), or 24+, and Python 3.10+ to run the browser preview.
 
 ```sh
-git clone https://github.com/nthnclrk/CleanFrame.git
+git clone https://github.com/maaaaarkf/CleanFrame.git
 cd CleanFrame
+git remote add upstream https://github.com/nthnclrk/CleanFrame.git
 npm ci
 npm run dev:public
 ```
